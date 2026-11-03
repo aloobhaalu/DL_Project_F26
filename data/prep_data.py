@@ -17,7 +17,7 @@ from pathlib import Path
 import pandas as pd
 
 # ---- settings ----
-MIN_LEN, MAX_LEN = 3, 8
+MIN_LEN, MAX_LEN = 3, 10
 SEED = 0
 TRAIN_FRAC, VAL_FRAC = 0.8, 0.1          # the rest is test
 NONWORD_VAL_FRAC = 0.1                   # small nonword set for tuning; rest is test

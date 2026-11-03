@@ -13,7 +13,7 @@ from nltk.corpus import words as nltk_words, stopwords
 from wordfreq import top_n_list
 
 # ---- settings ----
-MIN_LEN, MAX_LEN = 3, 8
+MIN_LEN, MAX_LEN = 3, 10
 TARGET = 40000             # how many real words we want (we may end up with fewer)
 POOL = 300000              # how deep into the frequency ranking we're willing to look
 USE_DICT_FILTER = True     # keep only words that also appear in NLTK's dictionary
