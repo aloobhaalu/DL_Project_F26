@@ -1,4 +1,3 @@
-data/raw/
 results/checkpoints/
 *.pt
 *.pth
