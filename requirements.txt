@@ -1,0 +1,6 @@
+torch
+numpy
+wordfreq
+nltk
+tqdm
+matplotlib

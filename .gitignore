@@ -1,0 +1,7 @@
+data/raw/
+results/checkpoints/
+*.pt
+*.pth
+wandb/
+venv/
+__pycache__/
