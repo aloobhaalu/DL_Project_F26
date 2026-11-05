@@ -40,12 +40,18 @@ class AnagramTransformer(nn.Module):
         self.out = nn.Linear(d_model, VOCAB_SIZE)
         self.ngram_head = nn.Linear(d_model, NGRAM_DIM) if ngram_head else None
 
+        # Embeddings: std 1/sqrt(d) so the sqrt(d) scaling in encode/decode is correct
+        for e in (self.emb, self.enc_pos, self.dec_pos):
+            nn.init.normal_(e.weight, mean=0.0, std=d_model ** -0.5)
+        with torch.no_grad():
+            self.emb.weight[PAD].zero_()
+
     # ---- pieces
     def encode(self, src):
         """Returns per-letter states h (B,L,d), pad mask (B,L), pooled vector z (B,d)."""
         pad_mask = src == PAD
         pos = torch.arange(src.size(1), device=src.device)
-        x = self.emb(src) * math.sqrt(self.d_model) + self.enc_pos(pos)
+        x = (self.emb(src) + self.enc_pos(pos)) * math.sqrt(self.d_model)
         h = self.encoder(x, src_key_padding_mask=pad_mask)
         keep = (~pad_mask).unsqueeze(-1).float()
         z = (h * keep).sum(1) / keep.sum(1)  # masked mean pool
@@ -54,7 +60,7 @@ class AnagramTransformer(nn.Module):
     def decode(self, tgt_in, h, pad_mask):
         T = tgt_in.size(1)
         pos = torch.arange(T, device=tgt_in.device)
-        y = self.emb(tgt_in) * math.sqrt(self.d_model) + self.dec_pos(pos)
+        y = (self.emb(tgt_in) + self.dec_pos(pos)) * math.sqrt(self.d_model)
         causal = torch.triu(torch.ones(T, T, dtype=torch.bool, device=tgt_in.device), 1)
         y = self.decoder(y, h, tgt_mask=causal,
                          tgt_key_padding_mask=(tgt_in == PAD),
