@@ -1,0 +1,120 @@
+{
+  "evaluation_scramble_seed": 123,
+  "checkpoint_epochs": {
+    "baseline": 55,
+    "orth": 60,
+    "perm": 55,
+    "full": 55
+  },
+  "selection_note": "Examples selected algorithmically from identical seed-123 inputs; predictions are unedited.",
+  "examples": [
+    {
+      "target": "stuttering",
+      "input": "rneuttstgi",
+      "length": 10,
+      "predictions": {
+        "baseline": "struttinge",
+        "orth": "stuttering",
+        "perm": "stritgeunt",
+        "full": "struteting"
+      },
+      "classes": {
+        "baseline": "incorrect_order",
+        "orth": "exact",
+        "perm": "incorrect_order",
+        "full": "incorrect_order"
+      },
+      "split": "Real"
+    },
+    {
+      "target": "uneasiness",
+      "input": "snsaeuesin",
+      "length": 10,
+      "predictions": {
+        "baseline": "uneasiness",
+        "orth": "unaiseness",
+        "perm": "sussenaine",
+        "full": "unassinese"
+      },
+      "classes": {
+        "baseline": "exact",
+        "orth": "incorrect_order",
+        "perm": "incorrect_order",
+        "full": "incorrect_order"
+      },
+      "split": "Real"
+    },
+    {
+      "target": "schoolwork",
+      "input": "lhosorkcwo",
+      "length": 10,
+      "predictions": {
+        "baseline": "shockwoorl",
+        "orth": "clorkshoow",
+        "perm": "schoolwork",
+        "full": "sholworkco"
+      },
+      "classes": {
+        "baseline": "incorrect_order",
+        "orth": "incorrect_order",
+        "perm": "exact",
+        "full": "incorrect_order"
+      },
+      "split": "Real"
+    },
+    {
+      "target": "undersized",
+      "input": "nzerudseid",
+      "length": 10,
+      "predictions": {
+        "baseline": "sunderzide",
+        "orth": "suzendider",
+        "perm": "suzerdined",
+        "full": "undersized"
+      },
+      "classes": {
+        "baseline": "incorrect_order",
+        "orth": "incorrect_order",
+        "perm": "incorrect_order",
+        "full": "exact"
+      },
+      "split": "Real"
+    },
+    {
+      "target": "tedious",
+      "input": "osedtui",
+      "length": 7,
+      "predictions": {
+        "baseline": "touside",
+        "orth": "diostue",
+        "perm": "outside",
+        "full": "soutied"
+      },
+      "classes": {
+        "baseline": "incorrect_order",
+        "orth": "incorrect_order",
+        "perm": "alternative_valid",
+        "full": "incorrect_order"
+      },
+      "split": "Real"
+    },
+    {
+      "target": "darsighted",
+      "input": "gdsedirath",
+      "length": 10,
+      "predictions": {
+        "baseline": "dishregatd",
+        "orth": "dishtraged",
+        "perm": "dishraghte",
+        "full": "dishtradge"
+      },
+      "classes": {
+        "baseline": "incorrect_order",
+        "orth": "incorrect_order",
+        "perm": "incorrect_multiset",
+        "full": "incorrect_order"
+      },
+      "split": "Nonword"
+    }
+  ]
+}

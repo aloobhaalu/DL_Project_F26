@@ -1,0 +1,170 @@
+{
+  "baseline": {
+    "train_sub": {
+      "exact": 0.6345,
+      "any_valid": 0.72,
+      "char_acc": 0.7363958333333327,
+      "perm_valid": 0.997,
+      "n": 4000,
+      "failure_percent": {
+        "Exact match": 63.449999999999996,
+        "Alternative valid anagram": 8.550000000000002,
+        "Incorrect ordering": 27.700000000000003,
+        "Incorrect character multiset": 0.30000000000000027
+      }
+    },
+    "test": {
+      "exact": 0.2842210054753609,
+      "any_valid": 0.34270781483325036,
+      "char_acc": 0.5002811751878437,
+      "perm_valid": 0.9917869586859134,
+      "n": 4018,
+      "failure_percent": {
+        "Exact match": 28.42210054753609,
+        "Alternative valid anagram": 5.848680935788947,
+        "Incorrect ordering": 64.90791438526631,
+        "Incorrect character multiset": 0.8213041314086622
+      }
+    },
+    "nonwords_test": {
+      "exact": 0.12312734082397003,
+      "any_valid": 0.12312734082397003,
+      "char_acc": 0.3801483264966536,
+      "perm_valid": 0.9831460674157303,
+      "n": 25632,
+      "failure_percent": {
+        "Exact match": 12.312734082397004,
+        "Alternative valid anagram": 0.0,
+        "Incorrect ordering": 86.00187265917603,
+        "Incorrect character multiset": 1.6853932584269704
+      }
+    },
+    "generalization_gap_pp": 35.027899452463906
+  },
+  "orth": {
+    "train_sub": {
+      "exact": 0.62825,
+      "any_valid": 0.7165,
+      "char_acc": 0.7346795634920629,
+      "perm_valid": 0.995,
+      "n": 4000,
+      "failure_percent": {
+        "Exact match": 62.824999999999996,
+        "Alternative valid anagram": 8.825000000000005,
+        "Incorrect ordering": 27.849999999999998,
+        "Incorrect character multiset": 0.5000000000000004
+      }
+    },
+    "test": {
+      "exact": 0.28247884519661526,
+      "any_valid": 0.3437033349925336,
+      "char_acc": 0.5046884258930033,
+      "perm_valid": 0.9825783972125436,
+      "n": 4018,
+      "failure_percent": {
+        "Exact match": 28.247884519661525,
+        "Alternative valid anagram": 6.122448979591832,
+        "Incorrect ordering": 63.887506222001,
+        "Incorrect character multiset": 1.7421602787456414
+      }
+    },
+    "nonwords_test": {
+      "exact": 0.12698970037453183,
+      "any_valid": 0.12698970037453183,
+      "char_acc": 0.38384551242991094,
+      "perm_valid": 0.9773720349563046,
+      "n": 25632,
+      "failure_percent": {
+        "Exact match": 12.698970037453183,
+        "Alternative valid anagram": 0.0,
+        "Incorrect ordering": 85.03823345817729,
+        "Incorrect character multiset": 2.2627965043695353
+      }
+    },
+    "generalization_gap_pp": 34.57711548033847
+  },
+  "perm": {
+    "train_sub": {
+      "exact": 0.603,
+      "any_valid": 0.683,
+      "char_acc": 0.712418154761904,
+      "perm_valid": 0.99725,
+      "n": 4000,
+      "failure_percent": {
+        "Exact match": 60.3,
+        "Alternative valid anagram": 8.000000000000007,
+        "Incorrect ordering": 31.42499999999999,
+        "Incorrect character multiset": 0.275000000000003
+      }
+    },
+    "test": {
+      "exact": 0.2735191637630662,
+      "any_valid": 0.33051269288203083,
+      "char_acc": 0.49696504618107257,
+      "perm_valid": 0.9917869586859134,
+      "n": 4018,
+      "failure_percent": {
+        "Exact match": 27.35191637630662,
+        "Alternative valid anagram": 5.699352911896466,
+        "Incorrect ordering": 66.12742658038826,
+        "Incorrect character multiset": 0.8213041314086622
+      }
+    },
+    "nonwords_test": {
+      "exact": 0.12386860174781524,
+      "any_valid": 0.12386860174781524,
+      "char_acc": 0.3796161760844692,
+      "perm_valid": 0.9848626716604245,
+      "n": 25632,
+      "failure_percent": {
+        "Exact match": 12.386860174781523,
+        "Alternative valid anagram": 0.0,
+        "Incorrect ordering": 86.09940699126093,
+        "Incorrect character multiset": 1.5137328339575484
+      }
+    },
+    "generalization_gap_pp": 32.94808362369338
+  },
+  "full": {
+    "train_sub": {
+      "exact": 0.61775,
+      "any_valid": 0.70575,
+      "char_acc": 0.7238254960317446,
+      "perm_valid": 0.9965,
+      "n": 4000,
+      "failure_percent": {
+        "Exact match": 61.775000000000006,
+        "Alternative valid anagram": 8.799999999999997,
+        "Incorrect ordering": 29.075000000000006,
+        "Incorrect character multiset": 0.34999999999999476
+      }
+    },
+    "test": {
+      "exact": 0.27277252364360377,
+      "any_valid": 0.3320059731209557,
+      "char_acc": 0.4943883476735621,
+      "perm_valid": 0.98456943753111,
+      "n": 4018,
+      "failure_percent": {
+        "Exact match": 27.277252364360375,
+        "Alternative valid anagram": 5.923344947735193,
+        "Incorrect ordering": 65.25634644101544,
+        "Incorrect character multiset": 1.5430562468889963
+      }
+    },
+    "nonwords_test": {
+      "exact": 0.12457084893882647,
+      "any_valid": 0.12457084893882647,
+      "char_acc": 0.3818223097863896,
+      "perm_valid": 0.9764357053682896,
+      "n": 25632,
+      "failure_percent": {
+        "Exact match": 12.457084893882648,
+        "Alternative valid anagram": 0.0,
+        "Incorrect ordering": 85.18648564294631,
+        "Incorrect character multiset": 2.356429463171039
+      }
+    },
+    "generalization_gap_pp": 34.49774763563963
+  }
+}

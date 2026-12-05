@@ -1,0 +1,18 @@
+{
+ "name": "baseline",
+ "orth_weight": 0.0,
+ "perm_weight": 0.0,
+ "epochs": 60,
+ "batch_size": 256,
+ "lr": 0.0005,
+ "warmup": 300,
+ "d_model": 256,
+ "nhead": 4,
+ "layers": 3,
+ "ff": 1024,
+ "dropout": 0.1,
+ "seed": 0,
+ "eval_every": 5,
+ "max_train": null,
+ "device": null
+}
